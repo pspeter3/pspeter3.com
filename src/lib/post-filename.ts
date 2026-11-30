@@ -14,10 +14,7 @@ export function parsePostFilename(filename: string) {
   if (!match) throw new Error(`Invalid post filename: ${filename}`);
   const [, iso, slug] = match;
   const date = new Date(`${iso}T00:00:00.000Z`);
-  if (
-    !Number.isFinite(date.getTime()) ||
-    date.toISOString().slice(0, 10) !== iso
-  )
+  if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== iso)
     throw new Error(`Invalid publication date: ${filename}`);
   const [year, month, day] = (legacyRouteDates[id] ?? iso).split("-");
   return {

@@ -1,7 +1,12 @@
 {
   "name": "pspeter3.com",
-  "description": "Personal website",
   "private": true,
+  "description": "Personal website",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pspeter3/pspeter3.com.git"
+  },
+  "type": "module",
   "scripts": {
     "start": "astro dev",
     "build": "astro build",
@@ -12,10 +17,6 @@
     "typecheck": "astro check",
     "check": "npm test",
     "test": "npm run format:check && npm run lint && npm run typecheck"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/pspeter3/pspeter3.com.git"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
@@ -34,7 +35,6 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.71.2"
   },
-  "type": "module",
   "engines": {
     "node": ">=24.0.0 <25 || >=26.0.0 <27"
   },

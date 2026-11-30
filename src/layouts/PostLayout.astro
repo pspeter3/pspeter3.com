@@ -9,10 +9,7 @@ interface Props {
 const { post } = Astro.props;
 ---
 
-<BaseLayout
-  title={post.entry.data.title}
-  description={post.entry.data.description}
->
+<BaseLayout title={post.entry.data.title} description={post.entry.data.description}>
   <PageContainer itemscope itemtype="http://schema.org/BlogPosting">
     <Header />
     <article class="prose max-w-none prose-sky dark:prose-invert">
