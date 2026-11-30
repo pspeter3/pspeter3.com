@@ -1,21 +1,22 @@
 {
   "name": "pspeter3.com",
-  "description": "Personal website",
   "private": true,
+  "description": "Personal website",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pspeter3/pspeter3.com.git"
+  },
+  "type": "module",
   "scripts": {
     "start": "astro dev",
     "build": "astro build",
-    "format": "prettier . --write --cache --cache-strategy content",
-    "format:check": "prettier . --check --cache --cache-strategy content",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
     "lint": "eslint . --cache --cache-strategy content --max-warnings 0",
     "lint:fix": "npm run lint -- --fix",
     "typecheck": "astro check",
     "check": "npm test",
     "test": "npm run format:check && npm run lint && npm run typecheck"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/pspeter3/pspeter3.com.git"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
@@ -29,29 +30,11 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-astro": "^3.2.1",
     "jiti": "^2.7.0",
-    "prettier": "^3.9.10",
-    "prettier-plugin-astro": "^1.1.1",
-    "prettier-plugin-tailwindcss": "^0.8.1",
+    "oxfmt": "^0.80.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.71.2"
   },
-  "prettier": {
-    "plugins": [
-      "prettier-plugin-astro",
-      "prettier-plugin-tailwindcss"
-    ],
-    "tailwindStylesheet": "./src/styles/global.css",
-    "overrides": [
-      {
-        "files": "*.astro",
-        "options": {
-          "parser": "astro"
-        }
-      }
-    ]
-  },
-  "type": "module",
   "engines": {
     "node": ">=24.0.0 <25 || >=26.0.0 <27"
   },
